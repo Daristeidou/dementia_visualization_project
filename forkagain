@@ -1,0 +1,4 @@
+Hi Demi!
+It was very lovely going through your Notebook! The Markdown cells explain your steps excellently, and the comments are very readable and complement the flow! I also enjoyed how you matched the colors on the brain map and the histogram!
+One change I could suggest is to import the "show" function from nilearn that you can then utilise at the end of your code to hide the line of text that comes up after the image is generated. This step in no way is crucial, but could increase clarity and readability of your Notebook!
+Great job!! 
